@@ -32,8 +32,9 @@ The repository is organized cleanly so that engineers, architects, and evaluator
 │   └── README.md                        # Deployment Guide & Language Navigator
 │
 ├── docs/                                # Technical Specifications & Architecture Documents
-│   ├── en/                              # 🇬🇧 ENGLISH DOCUMENTATION SUITE (14 Documents)
+│   ├── en/                              # 🇬🇧 ENGLISH DOCUMENTATION SUITE (15 Documents)
 │   │   ├── README.md                    # Documentation Index & Catalog
+│   │   ├── LIVE_TEST_AND_VERIFICATION_GUIDE.md # Live Test Queries, Scenarios & Verification Playbook
 │   │   ├── TASK_REQUIREMENTS_AND_RESULTS.md # Task Requirements, Queries & Live Outputs
 │   │   ├── REQUIREMENTS_AND_USAGE_GUIDE.md  # Comprehensive Operational Guide
 │   │   ├── VSCODE_MSSQL_GUIDE.md        # VS Code & MS SQL Setup and Execution Guide
@@ -47,7 +48,7 @@ The repository is organized cleanly so that engineers, architects, and evaluator
 │   │   ├── WORKFLOW.md                  # Development Phases Review Log
 │   │   ├── ARCHITECTURE.md              # Multi-tier Relational Architecture Model
 │   │   └── PROJECT_OVERVIEW.md          # Multi-warehouse Business Context & Domain
-│   ├── tr/                              # 🇹🇷 TÜRKÇE DOKÜMANTASYON SETİ (14 Doküman)
+│   ├── tr/                              # 🇹🇷 TÜRKÇE DOKÜMANTASYON SETİ (15 Doküman)
 │   └── README.md                        # Bilingual Documentation Portal
 │
 ├── tests/                               # Automated Verification & Assertion Suite

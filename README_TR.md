@@ -32,8 +32,9 @@ Projeyi ilk kez inceleyen bir mühendisin aradığı her şeyi eliyle koymuş gi
 │   └── README.md                        # SQL Dağıtım Kılavuzu & Dil Portalı
 │
 ├── docs/                                # Kapsamlı Mimari ve Teknik Dokümantasyon
-│   ├── tr/                              # 🇹🇷 TÜRKÇE DOKÜMANTASYON SETİ (14 Doküman)
+│   ├── tr/                              # 🇹🇷 TÜRKÇE DOKÜMANTASYON SETİ (15 Doküman)
 │   │   ├── README.md                    # Dokümantasyon Dizini & Hızlı Rehber
+│   │   ├── CANLI_TEST_VE_DOGRULAMA_KILAVUZU.md # Canlı Test Sorguları, Hazır Senaryolar & Doğrulama Rehberi
 │   │   ├── TASK_GEREKSINIMLERI_VE_SONUCLAR.md # Şartname Maddeleri, Doğrulama Sorguları & Çıktılar
 │   │   ├── GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md # Operasyonel Kullanım & Bileşen Kılavuzu
 │   │   ├── VSCODE_MSSQL_KILAVUZU.md     # VS Code & MS SQL Kurulum ve Adım Adım Çalıştırma Rehberi
@@ -47,7 +48,7 @@ Projeyi ilk kez inceleyen bir mühendisin aradığı her şeyi eliyle koymuş gi
 │   │   ├── WORKFLOW.md                  # Faz İlerleme Raporu ve Denetim Günlüğü
 │   │   ├── ARCHITECTURE.md              # Veri Bütünlüğü ve Katmanlı Mimari Şablonu
 │   │   └── PROJECT_OVERVIEW.md          # Proje Genel Bakış & Etki Alanı Sınırları
-│   ├── en/                              # 🇬🇧 ENGLISH DOCUMENTATION SUITE (14 Documents)
+│   ├── en/                              # 🇬🇧 ENGLISH DOCUMENTATION SUITE (15 Documents)
 │   └── README.md                        # İki Dilli Dokümantasyon Portalı
 │
 ├── tests/                               # Otomatik Doğrulama ve Test Paketi

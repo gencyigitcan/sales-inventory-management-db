@@ -13,6 +13,7 @@ Projeyi ilk kez inceleyen bir mühendisin veya yöneticinin aradığı her konuy
 
 | Doküman | Dil | Açıklama |
 |---|---|---|
+| **[CANLI_TEST_VE_DOGRULAMA_KILAVUZU.md](CANLI_TEST_VE_DOGRULAMA_KILAVUZU.md)** | TR | **Canlı Test & Doğrulama Kılavuzu:** `sp_SiparisOlustur`, tetikleyiciler ve raporlar için kopyala-yapıştır çalıştırılabilir test senaryoları, dinamik veri seçimi ve hata yakalama kılavuzu. |
 | **[TASK_GEREKSINIMLERI_VE_SONUCLAR.md](TASK_GEREKSINIMLERI_VE_SONUCLAR.md)** | TR | **Şartname & Sonuçlar:** Her bir görev maddesinin çalıştırılabilir SQL sorguları, mevcut tohum veritabanında dönen gerçek sonuç tabloları ve açıklamaları. |
 | **[GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md)** | TR | **Kullanım Kılavuzu:** Sistem bileşenlerinin entegrasyonu, parametreleri, beklenen ve mevcutta dönen verileri ve çıktı analizleri. |
 | **[VSCODE_MSSQL_KILAVUZU.md](VSCODE_MSSQL_KILAVUZU.md)** | TR | **VS Code Kurulum & Çalıştırma Rehberi:** macOS (Docker) ve Windows ortamlarında SQL Server kurulumu, VS Code mssql eklentisi yapılandırması ve adım adım kod yürütme kılavuzu. |

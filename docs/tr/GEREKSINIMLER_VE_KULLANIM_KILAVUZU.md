@@ -78,29 +78,46 @@ WHERE ISNULL(s.Miktar, -1.00) <> ISNULL(d.DefterBakiye, 0.00);
 ## 3. Madde 2: Stored Procedure – `dbo.sp_SiparisOlustur`
 
 ### 2.1 İlgili Çalıştırma Sorgusu (Başarılı Sipariş Senaryosu)
-Müşteri, adres, depo, çalışan ve Table-Valued Parameter (TVP) ile sipariş kalemleri gönderilerek sipariş oluşturulur:
+Müşteri, adres, depo, çalışan ve Table-Valued Parameter (TVP) ile sipariş kalemleri gönderilerek sipariş oluşturulur. Parametrelerin tohum verilerle %100 uyumlu ve dinamik çalışması için aşağıdaki kendi kendine çözümlenen (self-resolving) yapı kullanılır:
 
 ```sql
--- TVP Tanımı ve Sipariş Parametreleri
+USE SatisStokDB;
+GO
+
+-- 1. Aktif müşteri, adres, depo ve çalışanı dinamik olarak belirle
+DECLARE @MusteriID INT, @AdresID INT, @DepoID INT, @CalisanID INT;
+
+SELECT TOP 1 
+    @MusteriID = m.MusteriID,
+    @AdresID   = a.AdresID
+FROM dbo.Musteriler m
+INNER JOIN dbo.MusteriAdresleri a ON a.MusteriID = m.MusteriID AND a.AktifMi = 1
+WHERE m.AktifMi = 1;
+
+SELECT TOP 1 @DepoID = DepoID FROM dbo.Depolar WHERE AktifMi = 1;
+SELECT TOP 1 @CalisanID = CalisanID FROM dbo.Calisanlar WHERE AktifMi = 1;
+
+-- 2. Seçilen depoda yeterli stoğu bulunan 2 ürünü sepete ekle
 DECLARE @YeniSiparisKalemleri dbo.SiparisKalemType;
 INSERT INTO @YeniSiparisKalemleri (UrunID, Miktar)
-VALUES 
-    (1, 2.00), -- 1 nolu üründen 2 adet
-    (2, 1.00); -- 2 nolu üründen 1 adet
+SELECT TOP 2 s.UrunID, 1.00
+FROM dbo.Stoklar s
+INNER JOIN dbo.Urunler u ON u.UrunID = s.UrunID
+WHERE s.DepoID = @DepoID AND s.Miktar >= 5.00 AND u.AktifMi = 1;
 
 DECLARE @UretilenSiparisID INT;
 
--- Prosedürün Çağrılması
+-- 3. Prosedürün Çağrılması
 EXEC dbo.sp_SiparisOlustur
-    @MusteriID   = 1,
-    @AdresID     = 1,
-    @DepoID      = 1,
-    @CalisanID   = 1,
+    @MusteriID   = @MusteriID,
+    @AdresID     = @AdresID,
+    @DepoID      = @DepoID,
+    @CalisanID   = @CalisanID,
     @Kalemler    = @YeniSiparisKalemleri,
     @SiparisNotu = N'Kurumsal sipariş oluşturma testi',
     @SiparisID   = @UretilenSiparisID OUTPUT;
 
--- Oluşan Kayıtların Doğrulanması
+-- 4. Oluşan Kayıtların Doğrulanması
 SELECT @UretilenSiparisID AS UretilenSiparisID;
 SELECT * FROM dbo.Siparisler WHERE SiparisID = @UretilenSiparisID;
 SELECT * FROM dbo.SiparisDetaylari WHERE SiparisID = @UretilenSiparisID;

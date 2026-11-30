@@ -78,29 +78,46 @@ WHERE ISNULL(s.Miktar, -1.00) <> ISNULL(d.LedgerBalance, 0.00);
 ## 3. Requirement 2: Stored Procedure – `dbo.sp_SiparisOlustur`
 
 ### 3.1 Execution Query (Successful Order Placement)
-Orders are placed atomically by providing Customer ID, Address ID, Warehouse ID, Employee ID, and a Table-Valued Parameter (TVP) representing ordered products and quantities:
+Orders are placed atomically by providing Customer ID, Address ID, Warehouse ID, Employee ID, and a Table-Valued Parameter (TVP) representing ordered products and quantities. To ensure 100% compatibility across fresh and re-seeded environments, the self-resolving pattern below dynamically binds verified active entities:
 
 ```sql
--- Define TVP and Insert Order Lines
+USE SatisStokDB;
+GO
+
+-- 1. Dynamically select active customer, verified address, warehouse, and sales rep
+DECLARE @MusteriID INT, @AdresID INT, @DepoID INT, @CalisanID INT;
+
+SELECT TOP 1 
+    @MusteriID = m.MusteriID,
+    @AdresID   = a.AdresID
+FROM dbo.Musteriler m
+INNER JOIN dbo.MusteriAdresleri a ON a.MusteriID = m.MusteriID AND a.AktifMi = 1
+WHERE m.AktifMi = 1;
+
+SELECT TOP 1 @DepoID = DepoID FROM dbo.Depolar WHERE AktifMi = 1;
+SELECT TOP 1 @CalisanID = CalisanID FROM dbo.Calisanlar WHERE AktifMi = 1;
+
+-- 2. Add 2 products with available stock >= 5 in the target warehouse
 DECLARE @NewOrderItems dbo.SiparisKalemType;
 INSERT INTO @NewOrderItems (UrunID, Miktar)
-VALUES 
-    (1, 2.00), -- 2 units of Product #1
-    (2, 1.00); -- 1 unit of Product #2
+SELECT TOP 2 s.UrunID, 1.00
+FROM dbo.Stoklar s
+INNER JOIN dbo.Urunler u ON u.UrunID = s.UrunID
+WHERE s.DepoID = @DepoID AND s.Miktar >= 5.00 AND u.AktifMi = 1;
 
 DECLARE @GeneratedOrderID INT;
 
--- Execute the Stored Procedure
+-- 3. Execute the Stored Procedure
 EXEC dbo.sp_SiparisOlustur
-    @MusteriID   = 1,
-    @AdresID     = 1,
-    @DepoID      = 1,
-    @CalisanID   = 1,
+    @MusteriID   = @MusteriID,
+    @AdresID     = @AdresID,
+    @DepoID      = @DepoID,
+    @CalisanID   = @CalisanID,
     @Kalemler    = @NewOrderItems,
     @SiparisNotu = N'Corporate priority order test',
     @SiparisID   = @GeneratedOrderID OUTPUT;
 
--- Verify Created Records
+-- 4. Verify Created Records
 SELECT @GeneratedOrderID AS GeneratedOrderID;
 SELECT * FROM dbo.Siparisler WHERE SiparisID = @GeneratedOrderID;
 SELECT * FROM dbo.SiparisDetaylari WHERE SiparisID = @GeneratedOrderID;

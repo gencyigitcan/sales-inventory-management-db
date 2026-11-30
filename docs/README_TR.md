@@ -14,6 +14,7 @@ Bu dizin, projenin tüm mimari kararlarını, veri sözlüklerini, test strateji
 
 | Doküman | Açıklama |
 |---|---|
+| **[docs/tr/CANLI_TEST_VE_DOGRULAMA_KILAVUZU.md](tr/CANLI_TEST_VE_DOGRULAMA_KILAVUZU.md)** | **Canlı Test & Doğrulama Kılavuzu:** `sp_SiparisOlustur`, tetikleyiciler ve analitik rapor için kopyala-yapıştır çalıştırılabilir hazır test sorguları ve hata senaryoları. |
 | **[docs/tr/TASK_GEREKSINIMLERI_VE_SONUCLAR.md](tr/TASK_GEREKSINIMLERI_VE_SONUCLAR.md)** | **Şartname & Canlı Sonuçlar:** Her bir görev maddesinin sorgusu, 220 siparişlik tohum veritabanında dönen gerçek sonuç tabloları ve açıklamaları. |
 | **[docs/tr/GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](tr/GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md)** | **Kullanım Kılavuzu:** Sistem bileşenlerinin entegrasyonu, prosedür parametreleri, tetikleyici davranışları ve analitik rapor çıktı analizleri. |
 | **[docs/tr/VSCODE_MSSQL_KILAVUZU.md](tr/VSCODE_MSSQL_KILAVUZU.md)** | **VS Code Kurulum & Çalıştırma Rehberi:** macOS (Docker) ve Windows ortamlarında SQL Server kurulumu, VS Code mssql eklentisi yapılandırması ve adım adım kod yürütme kılavuzu. |
@@ -34,6 +35,7 @@ Bu dizin, projenin tüm mimari kararlarını, veri sözlüklerini, test strateji
 
 | Document | Purpose |
 |---|---|
+| **[docs/en/LIVE_TEST_AND_VERIFICATION_GUIDE.md](en/LIVE_TEST_AND_VERIFICATION_GUIDE.md)** | **Live Test & Verification Guide:** Ready-to-execute copy-paste scripts for `sp_SiparisOlustur`, triggers, and analytical reports with dynamic entity binding. |
 | **[docs/en/TASK_REQUIREMENTS_AND_RESULTS.md](en/TASK_REQUIREMENTS_AND_RESULTS.md)** | **Task Requirements & Results:** Item-by-item breakdown of specifications, executable SQL queries, actual returned live data tables, and analysis. |
 | **[docs/en/REQUIREMENTS_AND_USAGE_GUIDE.md](en/REQUIREMENTS_AND_USAGE_GUIDE.md)** | **Usage Guide:** Full requirement breakdown, verification queries, parameter examples, expected vs. live returned outputs, and business logic analysis. |
 | **[docs/en/VSCODE_MSSQL_GUIDE.md](en/VSCODE_MSSQL_GUIDE.md)** | **VS Code Setup & Execution Guide:** SQL Server setup on macOS (Docker) and Windows, VS Code mssql extension configuration, and step-by-step query execution manual. |

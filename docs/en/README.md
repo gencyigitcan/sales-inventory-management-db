@@ -13,6 +13,7 @@ All documents are categorized below to provide immediate clarity for software en
 
 | Document | Lang | Purpose |
 |---|---|---|
+| **[LIVE_TEST_AND_VERIFICATION_GUIDE.md](LIVE_TEST_AND_VERIFICATION_GUIDE.md)** | ENG | **Live Test & Verification Guide:** Ready-to-execute copy-paste scripts for `sp_SiparisOlustur`, triggers, and analytical reports with dynamic entity binding and error handling. |
 | **[TASK_REQUIREMENTS_AND_RESULTS.md](TASK_REQUIREMENTS_AND_RESULTS.md)** | ENG | **Task Requirements & Results:** Item-by-item breakdown of task specifications, executable verification queries, actual returned live data tables, and architectural analysis. |
 | **[REQUIREMENTS_AND_USAGE_GUIDE.md](REQUIREMENTS_AND_USAGE_GUIDE.md)** | ENG | **Usage Guide:** Full requirement breakdown, executable verification queries, parameter examples, expected vs. live returned outputs, and business logic analysis. |
 | **[VSCODE_MSSQL_GUIDE.md](VSCODE_MSSQL_GUIDE.md)** | ENG | **VS Code Setup & Execution Guide:** SQL Server setup on macOS (Docker) and Windows, VS Code mssql extension configuration, and step-by-step query execution manual. |
