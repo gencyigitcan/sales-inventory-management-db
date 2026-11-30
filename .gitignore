@@ -1,0 +1,16 @@
+# Local environment
+.env
+.env.*
+*.user
+*.suo
+*.log
+*.bak
+*.trn
+*.mdf
+*.ldf
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
