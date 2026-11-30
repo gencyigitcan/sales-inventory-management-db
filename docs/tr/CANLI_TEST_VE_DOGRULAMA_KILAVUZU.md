@@ -82,12 +82,12 @@ FROM dbo.Siparisler
 WHERE SiparisID = @YeniSiparisID;
 
 -- Kalem detayları (Snapshot fiyat ve kural uygulandı mı?)
-SELECT SiparisDetayID, SiparisID, UrunID, Miktar, BirimFiyat, IndirimOrani, NetTutar, KDVTutari, ToplamTutar 
+SELECT SiparisDetayID, SiparisID, UrunID, Miktar, BirimFiyat, IndirimOrani, SatirNetTutar, KDVTutari, SatirToplami 
 FROM dbo.SiparisDetaylari 
 WHERE SiparisID = @YeniSiparisID;
 
 -- Stok Defteri (StokHareketleri'ne çıkış yazıldı mı?)
-SELECT HareketID, StokID, HareketTipi, Miktar, Yon, ReferansTipi, ReferansID, Aciklama 
+SELECT HareketID, DepoID, UrunID, HareketTipi, Miktar, Yon, ReferansTipi, ReferansID, Aciklama 
 FROM dbo.StokHareketleri 
 WHERE ReferansTipi = 'SIPARIS' AND ReferansID = @YeniSiparisID;
 ```

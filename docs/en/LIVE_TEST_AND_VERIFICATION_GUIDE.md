@@ -82,12 +82,12 @@ FROM dbo.Siparisler
 WHERE SiparisID = @NewOrderID;
 
 -- Order Lines (Snapshot BirimFiyat & PERSISTED computed columns)
-SELECT SiparisDetayID, SiparisID, UrunID, Miktar, BirimFiyat, IndirimOrani, NetTutar, KDVTutari, ToplamTutar 
+SELECT SiparisDetayID, SiparisID, UrunID, Miktar, BirimFiyat, IndirimOrani, SatirNetTutar, KDVTutari, SatirToplami 
 FROM dbo.SiparisDetaylari 
 WHERE SiparisID = @NewOrderID;
 
 -- Inventory Ledger (StokHareketleri decrement entry)
-SELECT HareketID, StokID, HareketTipi, Miktar, Yon, ReferansTipi, ReferansID, Aciklama 
+SELECT HareketID, DepoID, UrunID, HareketTipi, Miktar, Yon, ReferansTipi, ReferansID, Aciklama 
 FROM dbo.StokHareketleri 
 WHERE ReferansTipi = 'SIPARIS' AND ReferansID = @NewOrderID;
 ```
