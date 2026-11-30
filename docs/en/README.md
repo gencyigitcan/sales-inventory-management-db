@@ -15,6 +15,7 @@ All documents are categorized below to provide immediate clarity for software en
 |---|---|---|
 | **[TASK_REQUIREMENTS_AND_RESULTS.md](TASK_REQUIREMENTS_AND_RESULTS.md)** | ENG | **Task Requirements & Results:** Item-by-item breakdown of task specifications, executable verification queries, actual returned live data tables, and architectural analysis. |
 | **[REQUIREMENTS_AND_USAGE_GUIDE.md](REQUIREMENTS_AND_USAGE_GUIDE.md)** | ENG | **Usage Guide:** Full requirement breakdown, executable verification queries, parameter examples, expected vs. live returned outputs, and business logic analysis. |
+| **[VSCODE_MSSQL_GUIDE.md](VSCODE_MSSQL_GUIDE.md)** | ENG | **VS Code Setup & Execution Guide:** SQL Server setup on macOS (Docker) and Windows, VS Code mssql extension configuration, and step-by-step query execution manual. |
 | **[DATA_DICTIONARY.md](DATA_DICTIONARY.md)** | ENG/TR | **Data Dictionary:** Complete specifications for all 20 tables: column types, PK/FK relationships, CHECK constraints, 5 PERSISTED computed columns, and indexes. |
 | **[DECISIONS.md](DECISIONS.md)** | ENG/TR | **Architectural Decisions (D01–D20):** Frozen design decisions covering currency, ledger reconciliation, deterministic locking order, return rules, and revenue formulation. |
 | **[PERFORMANCE_NOTES.md](PERFORMANCE_NOTES.md)** | ENG | **Performance & Execution Plan:** Sargability analysis, covering range index seek designs, anti-fanout memory optimization, and query execution plan reviews. |

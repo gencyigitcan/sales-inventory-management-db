@@ -459,7 +459,7 @@ INCLUDE (IadeMiktari, IadeTutari);
 4. **Persisted Computed Columns:**  
    `NetTutar`, `KDVTutari`, and `ToplamTutar` are physically stored on disk (`PERSISTED`), eliminating CPU recomputation overhead during scanning.
 5. **Recursion Guard:**  
-   `OPTION (MAXRECURSION 100)` protects the server against runaway execution in case of anomalous cyclic graph definitions.
+   `OPTION (MAXRECURSION 100)` protects the server against runaway execution in the event of anomalous cyclic graph definitions.
 
 ---
 

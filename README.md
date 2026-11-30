@@ -32,10 +32,11 @@ The repository is organized cleanly so that engineers, architects, and evaluator
 │   └── README.md                        # Deployment Guide & Language Navigator
 │
 ├── docs/                                # Technical Specifications & Architecture Documents
-│   ├── en/                              # 🇬🇧 ENGLISH DOCUMENTATION SUITE (13 Documents)
+│   ├── en/                              # 🇬🇧 ENGLISH DOCUMENTATION SUITE (14 Documents)
 │   │   ├── README.md                    # Documentation Index & Catalog
 │   │   ├── TASK_REQUIREMENTS_AND_RESULTS.md # Task Requirements, Queries & Live Outputs
 │   │   ├── REQUIREMENTS_AND_USAGE_GUIDE.md  # Comprehensive Operational Guide
+│   │   ├── VSCODE_MSSQL_GUIDE.md        # VS Code & MS SQL Setup and Execution Guide
 │   │   ├── DATA_DICTIONARY.md           # 20-Table Data Dictionary & Type Contracts
 │   │   ├── DECISIONS.md                 # Architectural Decision Records (D01 – D20)
 │   │   ├── PERFORMANCE_NOTES.md         # Indexing, Sargability & Execution Plan Review
@@ -46,7 +47,7 @@ The repository is organized cleanly so that engineers, architects, and evaluator
 │   │   ├── WORKFLOW.md                  # Development Phases Review Log
 │   │   ├── ARCHITECTURE.md              # Multi-tier Relational Architecture Model
 │   │   └── PROJECT_OVERVIEW.md          # Multi-warehouse Business Context & Domain
-│   ├── tr/                              # 🇹🇷 TÜRKÇE DOKÜMANTASYON SETİ (13 Doküman)
+│   ├── tr/                              # 🇹🇷 TÜRKÇE DOKÜMANTASYON SETİ (14 Doküman)
 │   └── README.md                        # Bilingual Documentation Portal
 │
 ├── tests/                               # Automated Verification & Assertion Suite
@@ -79,7 +80,7 @@ GO
 ```
 
 ### 2. Deploy the Production Scripts in Order
-Using `sqlcmd` CLI or SQL Server Management Studio (SSMS) / Azure Data Studio:
+Using `sqlcmd` CLI or SQL Server Management Studio (SSMS) / Azure Data Studio / VS Code:
 ```bash
 sqlcmd -S localhost -d SatisStokDB -U sa -P 'YourStrongPassword!' -I -i sql/01_schema.sql
 sqlcmd -S localhost -d SatisStokDB -U sa -P 'YourStrongPassword!' -I -i sql/02_data.sql
@@ -87,6 +88,8 @@ sqlcmd -S localhost -d SatisStokDB -U sa -P 'YourStrongPassword!' -I -i sql/03_s
 sqlcmd -S localhost -d SatisStokDB -U sa -P 'YourStrongPassword!' -I -i sql/04_triggers.sql
 sqlcmd -S localhost -d SatisStokDB -U sa -P 'YourStrongPassword!' -I -i sql/05_query.sql
 ```
+
+> 💡 **Visual Studio Code User?** Check our step-by-step [VS Code & MS SQL Execution Guide (docs/en/VSCODE_MSSQL_GUIDE.md)](docs/en/VSCODE_MSSQL_GUIDE.md) covering macOS Docker setup, VS Code extension configuration, and query execution.
 
 ### 3. Run the Automated Test Suite
 ```bash

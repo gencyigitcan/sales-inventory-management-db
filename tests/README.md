@@ -25,7 +25,7 @@ Testing documentation is organized into dedicated **English (`tests/en/`)** and 
 | `02_order_procedure_tests.sql` | `sql/03_sp.sql` (`dbo.SiparisKalemType`, `dbo.sp_SiparisOlustur`) | Single session | Isolated `QA02_*` fixtures cleaned up at start & end |
 | `03_price_trigger_tests.sql` | `sql/04_triggers.sql` (`dbo.trg_Urunler_FiyatDegisim`) | Single session | Isolated `QA03_*` fixtures cleaned up at start & end |
 | `04_return_trigger_tests.sql` | `sql/04_triggers.sql` (`dbo.trg_Iadeler_StokIade`) | Single session | Requires `03_sp.sql` + `04_triggers.sql`; cleans `QA04_*` |
-| `05_reporting_reconciliation.sql` | `sql/05_query.sql` (Control totals + adversarial edge-case suite) | Single session | Part A read-only; Part B (`T05.08`) always `ROLLBACK`s |
+| `05_reporting_reconciliation.sql` | `sql/05_query.sql` (Control totals + adversarial edge scenario suite) | Single session | Part A read-only; Part B (`T05.08`) always `ROLLBACK`s |
 | [`tests/en/06_concurrency_test_instructions.md`](en/06_concurrency_test_instructions.md) | `sp_SiparisOlustur` & `trg_Iadeler_StokIade` under real races | **Two+ sessions** (`Session A`, `Session B`, `Session C`) | Isolated `QA06_*` fixtures with dedicated Setup & Cleanup |
 
 ---

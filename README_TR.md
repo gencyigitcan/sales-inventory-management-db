@@ -32,10 +32,11 @@ Projeyi ilk kez inceleyen bir mühendisin aradığı her şeyi eliyle koymuş gi
 │   └── README.md                        # SQL Dağıtım Kılavuzu & Dil Portalı
 │
 ├── docs/                                # Kapsamlı Mimari ve Teknik Dokümantasyon
-│   ├── tr/                              # 🇹🇷 TÜRKÇE DOKÜMANTASYON SETİ (13 Doküman)
+│   ├── tr/                              # 🇹🇷 TÜRKÇE DOKÜMANTASYON SETİ (14 Doküman)
 │   │   ├── README.md                    # Dokümantasyon Dizini & Hızlı Rehber
 │   │   ├── TASK_GEREKSINIMLERI_VE_SONUCLAR.md # Şartname Maddeleri, Doğrulama Sorguları & Çıktılar
 │   │   ├── GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md # Operasyonel Kullanım & Bileşen Kılavuzu
+│   │   ├── VSCODE_MSSQL_KILAVUZU.md     # VS Code & MS SQL Kurulum ve Adım Adım Çalıştırma Rehberi
 │   │   ├── DATA_DICTIONARY.md           # 20 Tablonun Veri Sözlüğü & Kolon Tip Sözleşmeleri
 │   │   ├── DECISIONS.md                 # D01 - D20 Mimari ve Veritabanı Kararları (ADR)
 │   │   ├── PERFORMANCE_NOTES.md         # İndeksleme, Sargability & Execution Plan Analizi
@@ -46,7 +47,7 @@ Projeyi ilk kez inceleyen bir mühendisin aradığı her şeyi eliyle koymuş gi
 │   │   ├── WORKFLOW.md                  # Faz İlerleme Raporu ve Denetim Günlüğü
 │   │   ├── ARCHITECTURE.md              # Veri Bütünlüğü ve Katmanlı Mimari Şablonu
 │   │   └── PROJECT_OVERVIEW.md          # Proje Genel Bakış & Etki Alanı Sınırları
-│   ├── en/                              # 🇬🇧 ENGLISH DOCUMENTATION SUITE (13 Documents)
+│   ├── en/                              # 🇬🇧 ENGLISH DOCUMENTATION SUITE (14 Documents)
 │   └── README.md                        # İki Dilli Dokümantasyon Portalı
 │
 ├── tests/                               # Otomatik Doğrulama ve Test Paketi
@@ -119,6 +120,10 @@ sqlcmd -S localhost -d SatisStokDB -U sa -P 'Parolaniz!' -I -i sql/03_sp.sql
 sqlcmd -S localhost -d SatisStokDB -U sa -P 'Parolaniz!' -I -i sql/04_triggers.sql
 sqlcmd -S localhost -d SatisStokDB -U sa -P 'Parolaniz!' -I -i sql/05_query.sql
 ```
+
+### 2.4 VS Code ve MS SQL Eklentisi ile Çalıştırma
+Visual Studio Code üzerinde macOS (Docker) veya Windows ortamında veritabanını ayağa kaldırma, `mssql` eklentisiyle bağlanma ve betikleri çalıştırma adımları için hazırlanan ayrıntılı görsel rehber:
+👉 **[VS Code & MS SQL Kurulum ve Çalıştırma Kılavuzu (docs/tr/VSCODE_MSSQL_KILAVUZU.md)](docs/tr/VSCODE_MSSQL_KILAVUZU.md)**
 
 ---
 

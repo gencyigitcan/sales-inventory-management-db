@@ -15,6 +15,7 @@ Projeyi ilk kez inceleyen bir mühendisin veya yöneticinin aradığı her konuy
 |---|---|---|
 | **[TASK_GEREKSINIMLERI_VE_SONUCLAR.md](TASK_GEREKSINIMLERI_VE_SONUCLAR.md)** | TR | **Şartname & Sonuçlar:** Her bir görev maddesinin çalıştırılabilir SQL sorguları, mevcut tohum veritabanında dönen gerçek sonuç tabloları ve açıklamaları. |
 | **[GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md)** | TR | **Kullanım Kılavuzu:** Sistem bileşenlerinin entegrasyonu, parametreleri, beklenen ve mevcutta dönen verileri ve çıktı analizleri. |
+| **[VSCODE_MSSQL_KILAVUZU.md](VSCODE_MSSQL_KILAVUZU.md)** | TR | **VS Code Kurulum & Çalıştırma Rehberi:** macOS (Docker) ve Windows ortamlarında SQL Server kurulumu, VS Code mssql eklentisi yapılandırması ve adım adım kod yürütme kılavuzu. |
 | **[DATA_DICTIONARY.md](DATA_DICTIONARY.md)** | TR/EN | **Veri Sözlüğü:** 20 tablonun kolonları, veri tipleri, PK/FK ilişkileri, CHECK kısıtları, 5 adet hesaplanan (PERSISTED) kolon ve indeks tanımları. |
 | **[DECISIONS.md](DECISIONS.md)** | TR/EN | **Mimari Kararlar (D01–D20):** Para birimi, bakiye-defter mutabakatı, eşzamanlı kilit sıralaması, iade kuralları ve ciro formülasyonu gibi 20 dondurulmuş karar. |
 | **[PERFORMANCE_NOTES.md](PERFORMANCE_NOTES.md)** | TR | **Performans & İndeks Analizi:** Sargability, covering range seek indeksleri, anti-fanout bellek optimizasyonu ve execution plan incelemeleri. |

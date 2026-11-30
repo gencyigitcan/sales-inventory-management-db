@@ -16,6 +16,7 @@ Bu dizin, projenin tüm mimari kararlarını, veri sözlüklerini, test strateji
 |---|---|
 | **[docs/tr/TASK_GEREKSINIMLERI_VE_SONUCLAR.md](tr/TASK_GEREKSINIMLERI_VE_SONUCLAR.md)** | **Şartname & Canlı Sonuçlar:** Her bir görev maddesinin sorgusu, 220 siparişlik tohum veritabanında dönen gerçek sonuç tabloları ve açıklamaları. |
 | **[docs/tr/GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](tr/GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md)** | **Kullanım Kılavuzu:** Sistem bileşenlerinin entegrasyonu, prosedür parametreleri, tetikleyici davranışları ve analitik rapor çıktı analizleri. |
+| **[docs/tr/VSCODE_MSSQL_KILAVUZU.md](tr/VSCODE_MSSQL_KILAVUZU.md)** | **VS Code Kurulum & Çalıştırma Rehberi:** macOS (Docker) ve Windows ortamlarında SQL Server kurulumu, VS Code mssql eklentisi yapılandırması ve adım adım kod yürütme kılavuzu. |
 | **[docs/tr/DATA_DICTIONARY.md](tr/DATA_DICTIONARY.md)** | **Veri Sözlüğü:** 20 tablonun kolonları, veri tipleri, PK/FK ilişkileri, CHECK kuralları, 5 adet PERSISTED hesaplanan kolon ve indeks tanımları. |
 | **[docs/tr/DECISIONS.md](tr/DECISIONS.md)** | **Mimari Kararlar (D01–D20):** Para birimi, stok defteri mutabakatı, eşzamanlı kilit sıralaması, iade kuralları ve ciro formülasyonu kararları. |
 | **[docs/tr/PERFORMANCE_NOTES.md](tr/PERFORMANCE_NOTES.md)** | **Performans & İndeks Analizi:** Sargability, covering range seek indeksleri, anti-fanout bellek optimizasyonu ve execution plan incelemeleri. |
@@ -35,6 +36,7 @@ Bu dizin, projenin tüm mimari kararlarını, veri sözlüklerini, test strateji
 |---|---|
 | **[docs/en/TASK_REQUIREMENTS_AND_RESULTS.md](en/TASK_REQUIREMENTS_AND_RESULTS.md)** | **Task Requirements & Results:** Item-by-item breakdown of specifications, executable SQL queries, actual returned live data tables, and analysis. |
 | **[docs/en/REQUIREMENTS_AND_USAGE_GUIDE.md](en/REQUIREMENTS_AND_USAGE_GUIDE.md)** | **Usage Guide:** Full requirement breakdown, verification queries, parameter examples, expected vs. live returned outputs, and business logic analysis. |
+| **[docs/en/VSCODE_MSSQL_GUIDE.md](en/VSCODE_MSSQL_GUIDE.md)** | **VS Code Setup & Execution Guide:** SQL Server setup on macOS (Docker) and Windows, VS Code mssql extension configuration, and step-by-step query execution manual. |
 | **[docs/en/DATA_DICTIONARY.md](en/DATA_DICTIONARY.md)** | **Data Dictionary:** Complete specifications for all 20 tables: column types, PK/FK relationships, CHECK constraints, 5 PERSISTED computed columns, and indexes. |
 | **[docs/en/DECISIONS.md](en/DECISIONS.md)** | **Architectural Decisions (D01–D20):** Frozen design decisions covering currency, ledger reconciliation, deterministic locking order, return rules, and revenue formulation. |
 | **[docs/en/PERFORMANCE_NOTES.md](en/PERFORMANCE_NOTES.md)** | **Performance & Execution Plan:** Sargability analysis, covering range index seek designs, anti-fanout memory optimization, and query execution plan reviews. |
