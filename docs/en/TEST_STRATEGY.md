@@ -1,6 +1,8 @@
 # Test Strategy
 
-> **Contract Alignment:** `INTENT.md`, `docs/DECISIONS.md` (`D01`–`D20`), `docs/DATA_DICTIONARY.md`, `docs/ACCEPTANCE_CRITERIA.md`, `docs/REQUIREMENTS_TRACEABILITY.md` (`R01`–`R25`).  
+> **Turkish Version / Türkçe Versiyon:** [Test Stratejisi (TEST_STRATEGY.md)](../tr/TEST_STRATEGY.md)
+
+> **Contract Alignment:** `INTENT.md`, `DECISIONS.md` (`D01`–`D20`), `DATA_DICTIONARY.md`, `docs/ACCEPTANCE_CRITERIA.md`, `REQUIREMENTS_TRACEABILITY.md` (`R01`–`R25`).  
 > **Verification Status Policy:** Never claim runtime verification based on static review alone, and **never** mark concurrency safety verified based on sequential tests.
 
 ---
@@ -16,7 +18,7 @@
    - Return stock trigger: `'BEKLEMEDE'` vs `'ONAYLANDI'` lifecycle, `'BEKLEMEDE' -> 'ONAYLANDI'` approval transition, `'REDDEDILDI'` quota release, cumulative cap enforcement across `'BEKLEMEDE' + 'ONAYLANDI'`, multi-row valid insert, multi-row atomic rollback on combined cap breach, multi-row approval `UPDATE`, alternative active warehouse auto-row creation, `'IPTAL'` order block, approved return immutability, inactive warehouse rejection, and ledger reconciliation.
 6. **Genuine Two-Session Concurrency Verification (`tests/06_concurrency_test_instructions.md`):** Real concurrent contention across two independent SQL Server sessions (plus Session C DMV lock monitor) testing stock oversell races (`sp_SiparisOlustur`), cumulative return races (`trg_Iadeler_StokIade`), simultaneous `WAITFOR TIME` final-unit bursts, and reverse-order multi-item deadlock prevention.
 7. **Analytical Reporting & Reconciliation (`tests/05_reporting_reconciliation.sql`):** Independent ground-truth control totals (read-only against live data) and rollback-isolated adversarial edge-case suite verifying recursive category roll-up, 12-month UTC+3 calendar completeness, `LAG` zero-prior protection, top product per root category, anti-fan-out unpaid/unshipped proportional allocations, top 3 employees per department with manager self-join, and 1:1 diff outputs for `sql/05_query.sql`.
-8. **Compatibility & Performance Review (`docs/PERFORMANCE_NOTES.md`):** SQL Server 2019 (`ProductMajorVersion >= 15`, compatibility `>= 150`) verification, actual execution plans, `STATISTICS IO/TIME`, and index trade-off validation.
+8. **Compatibility & Performance Review (`PERFORMANCE_NOTES.md`):** SQL Server 2019 (`ProductMajorVersion >= 15`, compatibility `>= 150`) verification, actual execution plans, `STATISTICS IO/TIME`, and index trade-off validation.
 
 ---
 
@@ -156,7 +158,7 @@ All SQL verification scripts (`00`–`05`) record structured pass/fail rows into
 | `R12`, `R13` | `03_price_trigger_tests.sql` (`T03.00`–`T03.07`) | Multi-row price audit, no-op ignored, non-price ignored, snapshot isolation |
 | `R14`, `R15` | `04_return_trigger_tests.sql` (`T04.00`–`T04.13`) + `06` (2A/2B/2C) | Status lifecycle, multi-row atomicity, alt warehouse, cumulative cap, 2-session return race |
 | `R16`–`R22` | `05_reporting_reconciliation.sql` (`T05.01`–`T05.08`) + `05_query.sql` diff | Recursive roll-up, 12-month grid, net revenue, `LAG`, top product, unpaid/unshipped anti-fan-out, top 3 employees |
-| `R24`, `R25` | `README.md`, `tests/README.md`, `docs/PERFORMANCE_NOTES.md` | Clean-room execution order, plan/IO/time review |
+| `R24`, `R25` | `README.md`, `tests/README.md`, `PERFORMANCE_NOTES.md` | Clean-room execution order, plan/IO/time review |
 
 ---
 

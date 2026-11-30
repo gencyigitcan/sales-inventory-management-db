@@ -4,7 +4,7 @@
 **Son Güncelleme:** `2026-11-30`  
 **Denetim Durumu:** Faz 0 - Faz 6 Tamamlandı; Tüm 5 SQL Dosyası Bağımsız Denetçi (Independent Reviewer) Tarafından Onaylandı (**ONAYLANDI / APPROVED**).  
 
-> **İngilizce Versiyon / English Version:** [REQUIREMENTS_TRACEABILITY.md](REQUIREMENTS_TRACEABILITY.md)
+> **İngilizce Versiyon / English Version:** [Requirements Traceability (REQUIREMENTS_TRACEABILITY.md)](../en/REQUIREMENTS_TRACEABILITY.md)
 
 ---
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|
 | **R01** | 20 Zorunlu Tablo | D01, D20 | 20 zorunlu `dbo.*` tablosu (`Ulkeler`..`FiyatGecmisi`), `dbo.Seq_SiparisNo` ve `dbo.SiparisKalemType` TVP sözleşmesi; `SET ANSI_NULLS ON; SET QUOTED_IDENTIFIER ON;` ile `Msg 1934` önlendi | `sql/01_schema.sql` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — AST ve Python şema testleri geçti; 0 Critical / 0 High |
 | **R02** | PK/FK/CHECK/DEFAULT/UQ | D01–D15, D20 | 20 PK, 28 FK (`ON DELETE NO ACTION`), 28 UQ/Filtered Index, cross-column ve self-FK CHECK kuralları (`UstKategoriID <> KategoriID`, `YoneticiID <> CalisanID`), `Stoklar(DepoID,UrunID)` PK | `sql/01_schema.sql` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — 28 FK, 28 UQ, 62 DEFAULT kısıtları statik doğrulandı |
-| **R03** | Performans İndeksleri | D09, D16, D17 | FK joinleri, stok lookup (`PK_Stoklar`), stok hareket ekstresi, 12 aylık sipariş penceresi (`IX_Siparisler_Tarih_Durum`), ödeme/kargo/iade/fiyat geçmişi covering indeksleri | `sql/01_schema.sql`, `docs/PERFORMANCE_NOTES_TR.md` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — Faz 6 Performans incelemesinde sargability ve covering seek doğrulandı |
+| **R03** | Performans İndeksleri | D09, D16, D17 | FK joinleri, stok lookup (`PK_Stoklar`), stok hareket ekstresi, 12 aylık sipariş penceresi (`IX_Siparisler_Tarih_Durum`), ödeme/kargo/iade/fiyat geçmişi covering indeksleri | `sql/01_schema.sql`, `PERFORMANCE_NOTES.md` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — Faz 6 Performans incelemesinde sargability ve covering seek doğrulandı |
 | **R04** | Anlamlı Tohum Veri | D01–D20 | Tüm 20 tabloda tutarlı veri, `Stoklar` ↔ `StokHareketleri` başlangıç ve tarihsel %100 mutabakatı (`SUM(Miktar * Yon)`), kategori hiyerarşisi, tedarikçiler, depolar, ödeme ve kargo kayıtları | `sql/02_data.sql` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — 20 tablo tohumlandı, stok defter farkı 0 satır |
 | **R05** | En Az 200 Sipariş | D16–D20 | `Siparisler` tablosunda 220 sipariş (210 aktif, 10 iptal; 12 aya yayılmış, çoklu kalemli, ödeme/kargo/iade ilişkili) üretildi | `sql/02_data.sql` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — 220 sipariş doğrulandı (şartname >= 200) |
 | **R06** | TVP Ürün Girişi | D01, D04, D06 | `dbo.SiparisKalemType (UrunID INT, Miktar DECIMAL(18,2))` TVP tipi ve `dbo.sp_SiparisOlustur` OUTPUT `@SiparisID` imzası uygulandı; yinelenen ürünler clustered PK ile toplandı | `sql/03_sp.sql` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — TVP ve parametre doğrulamaları tamamlandı |
@@ -34,4 +34,4 @@
 | **R22** | Departman Top 3 Çalışan + Yönetici | D18, D19 | Sipariş alan çalışanlar iade düşülmüş Net Ciroya göre sıralandı (`ROW_NUMBER() <= 3`); kök çalışanlar için `YoneticiAdSoyad = NULL` kuralı sağlandı | `sql/05_query.sql` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — Departman Top 3, çalışan Net Ciro mutabakatı ve NULL yönetici onaylandı |
 | **R23** | SQL Server 2019+ Uyumluluğu | D01–D20 | SQL Server 2019 uyumlu T-SQL (`DATETIME2(7)`, `DECIMAL(19,4)`, `SEQUENCE`, `STRING_AGG`, CTE, `PERSISTED NOT NULL`), tüm modüllerde `SET ANSI_NULLS ON; SET QUOTED_IDENTIFIER ON;` | Tüm `sql/*.sql` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — Motor uyumluluğu ve 0 NOLOCK garantisi onaylandı |
 | **R24** | README ve Çalıştırma Sırası | — | Kurulum sırası (`01_schema` -> `02_data` -> `03_sp` -> `04_triggers` -> `05_query`), veritabanı ayarları, varsayımlar ve test kılavuzu belgelendi | `README.md`, `README_TR.md` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — Eksiksiz Türkçe ve İngilizce kılavuz hazırlandı |
-| **R25** | Bonus İndeks & Plan Yorumu | D09, D16, D17 | Aday indeksler, plan analizi, kilit deseni, sargability, anti-fanout ve bellek optimizasyonu belgelendi | `docs/PERFORMANCE_NOTES_TR.md` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — Faz 6 kapsamında eksiksiz tamamlandı |
+| **R25** | Bonus İndeks & Plan Yorumu | D09, D16, D17 | Aday indeksler, plan analizi, kilit deseni, sargability, anti-fanout ve bellek optimizasyonu belgelendi | `PERFORMANCE_NOTES.md` | `ONAYLANDI` | `UYGULANDI & ONAYLANDI` — Faz 6 kapsamında eksiksiz tamamlandı |

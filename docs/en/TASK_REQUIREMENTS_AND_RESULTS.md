@@ -1,7 +1,7 @@
 # Task Requirements, Validation Queries & Live Output Analysis
 ## Sales and Inventory Management Database System (Microsoft SQL Server 2019+)
 
-> **Turkish Version / Türkçe Versiyon:** [Görev Gereksinimleri ve Sonuçlar (../tr/TASK_GEREKSINIMLERI_VE_SONUCLAR.md)](../tr/TASK_GEREKSINIMLERI_VE_SONUCLAR.md)  
+> **Turkish Version / Türkçe Versiyon:** [Görev Gereksinimleri ve Sonuçlar (TASK_GEREKSINIMLERI_VE_SONUCLAR.md)](../tr/TASK_GEREKSINIMLERI_VE_SONUCLAR.md)
 > **Related Guides:** [Requirements & Usage Guide](REQUIREMENTS_AND_USAGE_GUIDE.md) | [Data Dictionary](DATA_DICTIONARY.md) | [Decisions Log](DECISIONS.md) | [Performance Notes](PERFORMANCE_NOTES.md)
 
 This document provides a comprehensive mapping of every technical specification item for the multi-warehouse **Sales and Inventory Management Database System**, including the executable SQL verification queries for each item, the **actual returned live data tables** from the seed database, and in-depth architectural explanations.
@@ -472,7 +472,7 @@ INCLUDE (IadeMiktari, IadeTutari);
 | **[../sql/03_sp.sql](../../sql/en/03_sp.sql)** | Stored Procedure | `sp_SiparisOlustur`: TVP input, ordered `UPDLOCK, HOLDLOCK`, atomic rollback. |
 | **[../sql/04_triggers.sql](../../sql/en/04_triggers.sql)** | Triggers | Price change audit tracking and approved return inventory restoration. |
 | **[../sql/05_query.sql](../../sql/en/05_query.sql)** | Analytical Report | Single query, 31-column UNION ALL, recursive roll-up, gap-free LAG MoM %. |
-| **[../README.md](../README.md)** | Master Documentation | System architecture overview, execution guides, and enterprise standards. |
+| **[../../README.md](../../README.md)** | Master Documentation | System architecture overview, execution guides, and enterprise standards. |
 
 ### 🚀 Standard Execution Order
 ```bash

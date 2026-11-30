@@ -3,7 +3,7 @@
 
 This document tracks the live operational status, completed tasks, owning agents, and Quality Gates for every phase of the project.
 
-> **Turkish Version / Türkçe Versiyon:** [WORKFLOW_TR.md](../tr/WORKFLOW.md)
+> **Turkish Version / Türkçe Versiyon:** [İş Akışı ve Faz Takibi (WORKFLOW.md)](../tr/WORKFLOW.md)
 
 ---
 
@@ -17,7 +17,7 @@ This document tracks the live operational status, completed tasks, owning agents
 | **Phase 3** | **Order Stored Procedure** | SQL Developer, Independent Reviewer | `STATIC APPROVED (RUNTIME PENDING)` | `sql/03_sp.sql` (`sp_SiparisOlustur`) | 0 Critical/High code errors; INDEX(PK_Stoklar) lock hardened; awaiting runtime execution |
 | **Phase 4** | **Business Logic Triggers** | SQL Developer, Independent Reviewer | `STATIC APPROVED (RUNTIME PENDING)` | `sql/04_triggers.sql` (Price & Return Triggers) | 0 Critical, 0 High, 0 Medium findings; F04-01 clustered drive table defensively hardened |
 | **Phase 5** | **Analytical Reporting Query** | Reporting Engineer, Independent Reviewer | `STATIC APPROVED (RUNTIME PENDING)` | `sql/05_query.sql` (31-Column Canonical UNION ALL Schema) | 0 Critical, 0 High, 0 Medium findings; Finding-01 explicit CAST type hardening applied |
-| **Phase 6** | **Performance & Security Review** | Performance Reviewer, Independent Reviewer | `DONE` | `docs/PERFORMANCE_NOTES.md`, Plan Analysis | Index justification, sargability, anti-fanout, deadlock, and memory analysis completed |
+| **Phase 6** | **Performance & Security Review** | Performance Reviewer, Independent Reviewer | `DONE` | `PERFORMANCE_NOTES.md`, Plan Analysis | Index justification, sargability, anti-fanout, deadlock, and memory analysis completed |
 | **Phase 7** | **Final Packaging & Delivery** | Orchestrator | `DONE` | `README.md`, `DELIVERY_CHECKLIST.md`, Traceability | 5 SQL production files delivered; all checklist criteria verified |
 
 ---

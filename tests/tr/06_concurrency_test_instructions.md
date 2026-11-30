@@ -1,4 +1,4 @@
-# İki Oturumlu Eşzamanlılık Doğrulama Talimatları (`tests/06_concurrency_test_instructions_TR.md`)
+# İki Oturumlu Eşzamanlılık Doğrulama Talimatları (`tests/tr/06_concurrency_test_instructions.md`)
 ## Two-Session Concurrency Verification Guide (Türkçe)
 
 > **Zorunlu Kural:** Tek oturumlu ardışık testler (`02_order_procedure_tests.sql` ve `04_return_trigger_tests.sql`) eşzamanlılık güvenliğini kanıtlamaz. Aşağıdaki senaryolar kesinlikle **en az iki bağımsız SQL Server oturumu** (örneğin iki ayrı SSMS/Azure Data Studio sekmesi veya iki ayrı `sqlcmd` terminali) ve isteğe bağlı kilit izleme sekmesi (`Oturum C`) ile yürütülmelidir.

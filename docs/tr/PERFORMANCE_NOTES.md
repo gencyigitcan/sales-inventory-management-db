@@ -6,7 +6,7 @@
 **Referans Dokümanlar:** [DECISIONS.md](DECISIONS.md) (D01–D20), [DATA_DICTIONARY.md](DATA_DICTIONARY.md), `../sql/01_schema.sql` .. `../sql/05_query.sql`  
 **Durum:** Faz 6 Performans ve Eşzamanlılık Denetimi — ONAYLANDI  
 
-> **İngilizce Versiyon / English Version:** [PERFORMANCE_NOTES.md](PERFORMANCE_NOTES.md)
+> **İngilizce Versiyon / English Version:** [Performance Notes (PERFORMANCE_NOTES.md)](../en/PERFORMANCE_NOTES.md)
 
 ---
 

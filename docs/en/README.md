@@ -5,7 +5,7 @@ This directory contains the complete technical specifications, architectural dec
 
 All documents are categorized below to provide immediate clarity for software engineers, database architects, and evaluators.
 
-> **Turkish Version / Türkçe Versiyon:** [Dokümantasyon Rehberi (../tr/README.md)](../tr/README.md)
+> **Turkish Version / Türkçe Versiyon:** [Dokümantasyon Rehberi (README.md)](../tr/README.md)
 
 ---
 
@@ -63,8 +63,8 @@ All documents are categorized below to provide immediate clarity for software en
 
 | SQL Script | Specification Document | Verification Test Script |
 |---|---|---|
-| **[../sql/01_schema.sql](../../sql/en/01_schema.sql)** | [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | `../tests/00_schema_assertions.sql` |
-| **[../sql/02_data.sql](../../sql/en/02_data.sql)** | [REQUIREMENTS_AND_USAGE_GUIDE.md](REQUIREMENTS_AND_USAGE_GUIDE.md) §2 | `../tests/01_seed_assertions.sql` |
-| **[../sql/03_sp.sql](../../sql/en/03_sp.sql)** | [REQUIREMENTS_AND_USAGE_GUIDE.md](REQUIREMENTS_AND_USAGE_GUIDE.md) §3 | `../tests/02_order_procedure_tests.sql`, `../tests/06_concurrency_test_instructions.md` |
-| **[../sql/04_triggers.sql](../../sql/en/04_triggers.sql)** | [REQUIREMENTS_AND_USAGE_GUIDE.md](REQUIREMENTS_AND_USAGE_GUIDE.md) §4 | `../tests/03_price_trigger_tests.sql`, `../tests/04_return_trigger_tests.sql` |
-| **[../sql/05_query.sql](../../sql/en/05_query.sql)** | [REQUIREMENTS_AND_USAGE_GUIDE.md](REQUIREMENTS_AND_USAGE_GUIDE.md) §5 | `../tests/05_reporting_reconciliation.sql` |
+| **[sql/en/01_schema.sql](../../sql/en/01_schema.sql)** | [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | `tests/00_schema_assertions.sql` |
+| **[sql/en/02_data.sql](../../sql/en/02_data.sql)** | [REQUIREMENTS_AND_USAGE_GUIDE.md](REQUIREMENTS_AND_USAGE_GUIDE.md) §2 | `tests/01_seed_assertions.sql` |
+| **[sql/en/03_sp.sql](../../sql/en/03_sp.sql)** | [REQUIREMENTS_AND_USAGE_GUIDE.md](REQUIREMENTS_AND_USAGE_GUIDE.md) §3 | `tests/02_order_procedure_tests.sql`, `tests/en/06_concurrency_test_instructions.md` |
+| **[sql/en/04_triggers.sql](../../sql/en/04_triggers.sql)** | [REQUIREMENTS_AND_USAGE_GUIDE.md](REQUIREMENTS_AND_USAGE_GUIDE.md) §4 | `tests/03_price_trigger_tests.sql`, `tests/04_return_trigger_tests.sql` |
+| **[sql/en/05_query.sql](../../sql/en/05_query.sql)** | [REQUIREMENTS_AND_USAGE_GUIDE.md](REQUIREMENTS_AND_USAGE_GUIDE.md) §5 | `tests/05_reporting_reconciliation.sql` |

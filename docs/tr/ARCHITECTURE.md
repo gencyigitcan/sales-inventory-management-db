@@ -4,7 +4,7 @@
 **Proje:** Satış ve Stok Yönetimi Veritabanı Sistemi  
 **Veritabanı Motoru:** Microsoft SQL Server 2019+  
 
-> **İngilizce Versiyon / English Version:** [ARCHITECTURE.md](ARCHITECTURE.md)
+> **İngilizce Versiyon / English Version:** [Database Architecture (ARCHITECTURE.md)](../en/ARCHITECTURE.md)
 
 ---
 

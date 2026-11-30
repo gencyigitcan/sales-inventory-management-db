@@ -1,7 +1,7 @@
 # Satış ve Stok Yönetimi Veritabanı Sistemi
 ## Gereksinimler, Sorgular ve Çıktı Analiz Kılavuzu
 
-> **İngilizce Versiyon / English Version:** [Requirements & Usage Guide (../en/REQUIREMENTS_AND_USAGE_GUIDE.md)](../en/REQUIREMENTS_AND_USAGE_GUIDE.md)
+> **İngilizce Versiyon / English Version:** [Requirements & Usage Guide (REQUIREMENTS_AND_USAGE_GUIDE.md)](../en/REQUIREMENTS_AND_USAGE_GUIDE.md)
 
 Bu doküman; çok depolu bir dağıtım firması için geliştirilen Microsoft SQL Server 2019+ ilişkisel veritabanı çözümünün tüm teknik gereksinimlerini, bu gereksinimleri karşılayan SQL sorgu bloklarını ve sorguların mevcutta döndürdüğü sonuçları ayrıntılı olarak açıklamaktadır.
 
@@ -362,4 +362,4 @@ Raporlama sorgusunun (`../sql/05_query.sql`) büyük veri hacimlerinde milisaniy
 | **trg_Urunler_FiyatDegisim** | `sql/04_triggers.sql` | AFTER UPDATE, set-based multi-row, no-op filtreleme, SUSER_SNAME() | **ONAYLANDI** |
 | **trg_Iadeler_StokIade** | `sql/04_triggers.sql` | AFTER INSERT/UPDATE, THROW 50030 terminal koruması, 2 ifadeli kilit, THROW 50020 | **ONAYLANDI** |
 | **Analitik Raporlama Sorgusu** | `sql/05_query.sql` | Tek ifade, 31 kolonluk UNION ALL, recursive roll-up, kesintisiz LAG MoM %, Top 3 çalışan | **ONAYLANDI** |
-| **İndeks & Plan Yorumu** | `docs/PERFORMANCE_NOTES.md` | Sargability, covering seek, anti-fanout, deadlock ve bellek optimizasyonu | **ONAYLANDI** |
+| **İndeks & Plan Yorumu** | `PERFORMANCE_NOTES.md` | Sargability, covering seek, anti-fanout, deadlock ve bellek optimizasyonu | **ONAYLANDI** |

@@ -1,6 +1,6 @@
 # Project Overview
 
-> **Turkish Version / Türkçe Versiyon:** [Projeye Genel Bakış (../tr/PROJECT_OVERVIEW.md)](../tr/PROJECT_OVERVIEW.md)
+> **Turkish Version / Türkçe Versiyon:** [Projeye Genel Bakış (PROJECT_OVERVIEW.md)](../tr/PROJECT_OVERVIEW.md)
 
 ## Business context
 A distribution company sells products from multiple warehouses. Customers have addresses in cities/countries. Products belong to a hierarchical category and brand, may have multiple suppliers, have current prices and historical price changes. Orders are created by employees and fulfilled from a selected warehouse. Stock movements provide an auditable inventory ledger. Payments, shipments and returns support operational and analytical reporting.

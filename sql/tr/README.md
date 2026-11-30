@@ -5,7 +5,7 @@ Bu dizin, **Satış ve Stok Yönetimi Veritabanı Sistemi (Microsoft SQL Server 
 
 Tüm betikler **idempotent (tekrar çalıştırılabilir)** olarak tasarlanmış, tam ANSI uyumluluğu (`SET ANSI_NULLS ON`, `SET QUOTED_IDENTIFIER ON`) sağlanmış ve bağımsız test suitleri ile doğrulanmıştır.
 
-> **İngilizce Versiyon / English Version:** [../en/README.md](../en/README.md)
+> **İngilizce Versiyon / English Version:** [SQL Deployment Guide (English)](../en/README.md)
 
 ---
 

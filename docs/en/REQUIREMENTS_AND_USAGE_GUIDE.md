@@ -1,6 +1,8 @@
 # Sales & Inventory Management Database System
 ## Requirements, Verification Queries & Output Analysis Guide
 
+> **Turkish Version / Türkçe Versiyon:** [Gereksinimler & Kullanım Kılavuzu (GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md)](../tr/GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md)
+
 This document provides a comprehensive technical guide to the Microsoft SQL Server 2019+ relational database solution designed for a multi-warehouse enterprise distribution company. It details each requirement, the corresponding executable T-SQL queries and parameters, the expected and actual returned datasets, and the architectural principles behind them.
 
 ---
@@ -349,4 +351,4 @@ Detailed analysis in [PERFORMANCE_NOTES.md](PERFORMANCE_NOTES.md) covers optimiz
 | **trg_Urunler_FiyatDegisim** | `sql/04_triggers.sql` | AFTER UPDATE, set-based multi-row, no-op skipping, SUSER_SNAME() | **VERIFIED** |
 | **trg_Iadeler_StokIade** | `sql/04_triggers.sql` | AFTER INSERT/UPDATE, THROW 50030 terminal guard, 2-statement lock, THROW 50020 | **VERIFIED** |
 | **Analytical Reporting Query** | `sql/05_query.sql` | Single statement, 31-column UNION ALL, recursive roll-up, LAG MoM %, Top 3 employees | **VERIFIED** |
-| **Index & Execution Plan** | `docs/PERFORMANCE_NOTES.md` | Sargability, covering seek, anti-fanout, deadlock and memory optimization | **VERIFIED** |
+| **Index & Execution Plan** | `PERFORMANCE_NOTES.md` | Sargability, covering seek, anti-fanout, deadlock and memory optimization | **VERIFIED** |

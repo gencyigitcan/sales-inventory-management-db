@@ -1,12 +1,12 @@
-# Veri Sözlüğü, İlişki Matrisi ve Şema Tasarım Sözleşmesi (DATA_DICTIONARY_TR)
-## Data Dictionary, Relationship Matrix & Schema Design Contract (Türkçe)
+# Veri Sözlüğü, İlişki Matrisi ve Şema Tasarım Sözleşmesi
+## Satış ve Stok Yönetimi Veritabanı Sistemi (Microsoft SQL Server 2019+)
 
 **Hedef Motor:** Microsoft SQL Server 2019+ (Uyumluluk Seviyesi `150+`)  
 **Varsayılan Şema:** `dbo`  
 **Sözleşme Durumu:** `UYGULAMA İÇİN DONDURULDU (FROZEN)` (`2026-11-30`)  
 **Kapsam:** 20 zorunlu iş tablosu + 1 yardımcı sequence (`dbo.Seq_SiparisNo`) + 1 TVP tipi (`dbo.SiparisKalemType`)  
 
-> **İngilizce Versiyon / English Version:** [DATA_DICTIONARY.md](DATA_DICTIONARY.md)
+> **İngilizce Versiyon / English Version:** [Data Dictionary (DATA_DICTIONARY.md)](../en/DATA_DICTIONARY.md)
 
 ---
 

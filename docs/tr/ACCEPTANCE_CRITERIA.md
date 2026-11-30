@@ -2,7 +2,7 @@
 
 Aşağıdaki tüm kriterler eksiksiz olarak uygulanmış, bağımsız denetimden geçmiş ve Microsoft SQL Server 2019+ (Uyumluluk Seviyesi 150+) üzerinde otomatik test paketleri ile %100 doğrulanmıştır.
 
-> **İngilizce Versiyon / English Version:** [ACCEPTANCE_CRITERIA.md](ACCEPTANCE_CRITERIA.md)
+> **İngilizce Versiyon / English Version:** [Acceptance Criteria (ACCEPTANCE_CRITERIA.md)](../en/ACCEPTANCE_CRITERIA.md)
 
 ---
 
@@ -14,7 +14,7 @@ Aşağıdaki tüm kriterler eksiksiz olarak uygulanmış, bağımsız denetimden
 - [x] Kategori ve çalışan öz-referansları geçerlidir; kendine ebeveynlik/kendine yöneticilik yasaklanmıştır (`CHECK`).
 - [x] Kategori döngü önleme kuralı şema kısıtı ve `OPTION (MAXRECURSION 100)` ile korunmuştur.
 - [x] Depo ve ürün bazında stok tekilliği `(DepoID, UrunID)` ve negatif olmayan bakiye (`Miktar >= 0.00`) zorunludur.
-- [x] Örtücü ve filtrelenmiş indeksler `docs/PERFORMANCE_NOTES.md` gerekçeleriyle oluşturulmuştur.
+- [x] Örtücü ve filtrelenmiş indeksler `PERFORMANCE_NOTES.md` gerekçeleriyle oluşturulmuştur.
 
 ## Tohum Veri (`sql/02_data.sql`)
 - [x] Her tabloda anlamlı ve ilişkisel olarak geçerli test verisi bulunur.
@@ -60,5 +60,5 @@ Aşağıdaki tüm kriterler eksiksiz olarak uygulanmış, bağımsız denetimden
 ## Teslimat & Kalite
 - [x] Tüm betikler SQL Server 2019+ üzerinde belgelenen sırayla (`01` -> `02` -> `03` -> `04` -> `05`) çalışır.
 - [x] README kurulum, mimari kararlar, çalıştırma sırası ve doğrulama adımlarını eksiksiz belgeler.
-- [x] İzlenebilirlik matrisi (`docs/REQUIREMENTS_TRACEABILITY.md`) tüm testlerle eşlenmiştir.
-- [x] 20 mimari karar `docs/DECISIONS.md` dosyasında dondurulmuş ve onaylanmıştır.
+- [x] İzlenebilirlik matrisi (`REQUIREMENTS_TRACEABILITY.md`) tüm testlerle eşlenmiştir.
+- [x] 20 mimari karar `DECISIONS.md` dosyasında dondurulmuş ve onaylanmıştır.

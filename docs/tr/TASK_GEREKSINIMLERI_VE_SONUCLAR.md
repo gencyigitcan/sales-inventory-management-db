@@ -1,7 +1,7 @@
 # Görev Gereksinimleri, Doğrulama Sorguları ve Canlı Veri Çıktıları
 ## Satış ve Stok Yönetimi Veritabanı Sistemi (Microsoft SQL Server 2019+)
 
-> **İngilizce Versiyon / English Version:** [Task Requirements & Results (../en/TASK_REQUIREMENTS_AND_RESULTS.md)](../en/TASK_REQUIREMENTS_AND_RESULTS.md)  
+> **İngilizce Versiyon / English Version:** [Task Requirements & Results (TASK_REQUIREMENTS_AND_RESULTS.md)](../en/TASK_REQUIREMENTS_AND_RESULTS.md)
 > **İlgili Kılavuzlar:** [Gereksinimler & Kullanım Kılavuzu](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md) | [Veri Sözlüğü](DATA_DICTIONARY.md) | [Mimari Kararlar](DECISIONS.md) | [Performans Notları](PERFORMANCE_NOTES.md)
 
 Bu doküman; çok depolu bir dağıtım firması için geliştirilen **Satış ve Stok Yönetimi Veritabanı Sistemi**ne ait tüm şartname maddelerini, her bir maddeyi doğrulayan çalıştırılabilir SQL sorgularını, veritabanının mevcut tohum verileri üzerinde döndürdüğü **gerçek veri çıktı tablolarını** ve teknik açıklamalarını eksiksiz olarak sunmaktadır.
@@ -472,7 +472,7 @@ INCLUDE (IadeMiktari, IadeTutari);
 | **[../sql/03_sp.sql](../../sql/tr/03_sp.sql)** | Stored Procedure | `sp_SiparisOlustur`: TVP, sıralı UPDLOCK/HOLDLOCK kilit, rollback. |
 | **[../sql/04_triggers.sql](../../sql/tr/04_triggers.sql)** | Tetikleyiciler | Fiyat geçmişi denetim izi ve onaylı iade stok restorasyon tetikleyicileri. |
 | **[../sql/05_query.sql](../../sql/tr/05_query.sql)** | Analitik Rapor | Tek sorgu, 31 kolon UNION ALL, recursive roll-up, kesintisiz LAG MoM %. |
-| **[../README_TR.md](../README_TR.md)** | Ana Dokümantasyon | Proje özeti, çalıştırma komutları ve mimari standartlar. |
+| **[../../README_TR.md](../../README_TR.md)** | Ana Dokümantasyon | Proje özeti, çalıştırma komutları ve mimari standartlar. |
 
 ### 🚀 Doğru Çalıştırma Sırası (SSMS / sqlcmd)
 ```bash

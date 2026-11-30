@@ -4,7 +4,7 @@
 **Proje:** Satış ve Stok Yönetimi Veritabanı Sistemi  
 **Veritabanı Motoru:** Microsoft SQL Server 2019+  
 
-> **İngilizce Versiyon / English Version:** [PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md)
+> **İngilizce Versiyon / English Version:** [Project Overview (PROJECT_OVERVIEW.md)](../en/PROJECT_OVERVIEW.md)
 
 ---
 

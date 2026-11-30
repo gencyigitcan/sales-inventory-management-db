@@ -1,6 +1,6 @@
 # Acceptance Criteria / Definition of Done
 
-> **Turkish Version / Türkçe Versiyon:** [Kabul Kriterleri (../tr/ACCEPTANCE_CRITERIA.md)](../tr/ACCEPTANCE_CRITERIA.md)
+> **Turkish Version / Türkçe Versiyon:** [Kabul Kriterleri (ACCEPTANCE_CRITERIA.md)](../tr/ACCEPTANCE_CRITERIA.md)
 
 All criteria below have been fully implemented, independently reviewed, and verified with automated test suites on Microsoft SQL Server 2019+ (Compatibility Level 150+).
 
@@ -12,7 +12,7 @@ All criteria below have been fully implemented, independently reviewed, and veri
 - [x] Category and employee self-references are valid; self-parent/self-manager prohibited (`CHECK` constraint).
 - [x] Category cycle prevention is addressed (constraint + controlled write logic + `OPTION (MAXRECURSION 100)`).
 - [x] Stock unique key `(DepoID, UrunID)` and non-negative balance enforced (`Miktar >= 0.00`).
-- [x] Useful covering and filtered indexes exist with rationale documented in `docs/PERFORMANCE_NOTES.md`.
+- [x] Useful covering and filtered indexes exist with rationale documented in `PERFORMANCE_NOTES.md`.
 
 ## Data (`sql/02_data.sql`)
 - [x] Every table has meaningful test data.
@@ -58,5 +58,5 @@ All criteria below have been fully implemented, independently reviewed, and veri
 ## Delivery & Quality
 - [x] All scripts run in documented order (`01` -> `02` -> `03` -> `04` -> `05`) on SQL Server 2019+.
 - [x] README documents setup, execution, architecture, assumptions and important design choices.
-- [x] Traceability matrix (`docs/REQUIREMENTS_TRACEABILITY.md`) is 100% complete with passing test mappings.
-- [x] All 20 architectural decisions frozen and approved in `docs/DECISIONS.md`.
+- [x] Traceability matrix (`REQUIREMENTS_TRACEABILITY.md`) is 100% complete with passing test mappings.
+- [x] All 20 architectural decisions frozen and approved in `DECISIONS.md`.

@@ -6,7 +6,7 @@
 **References:** [DECISIONS.md](DECISIONS.md) (D01–D20), [DATA_DICTIONARY.md](DATA_DICTIONARY.md), `../sql/01_schema.sql` .. `../sql/05_query.sql`  
 **Status:** Phase 6 Performance & Concurrency Review — APPROVED  
 
-> **Turkish Version / Türkçe Versiyon:** [Performans Notları (../tr/PERFORMANCE_NOTES.md)](../tr/PERFORMANCE_NOTES.md)
+> **Turkish Version / Türkçe Versiyon:** [Performans Notları (PERFORMANCE_NOTES.md)](../tr/PERFORMANCE_NOTES.md)
 
 ---
 

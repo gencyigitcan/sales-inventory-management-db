@@ -1,4 +1,4 @@
-# Two-Session Concurrency Verification Instructions (`tests/06_concurrency_test_instructions.md`)
+# Two-Session Concurrency Verification Instructions (`tests/en/06_concurrency_test_instructions.md`)
 
 > **Turkish Version / Türkçe Versiyon:** [Eşzamanlılık Test Talimatları (../tr/06_concurrency_test_instructions.md)](../tr/06_concurrency_test_instructions.md)
 

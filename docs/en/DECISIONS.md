@@ -5,7 +5,7 @@ Status legend: `OPEN`, `PROPOSED`, `APPROVED`, `REJECTED`.
 
 All core architectural and business-rule decisions (`D01`–`D20`) have been reviewed and brought to **`APPROVED`** status as of `2026-11-30`. Downstream SQL implementation (`sql/01_schema.sql`–`sql/05_query.sql`) and verification scripts (`tests/`) must adhere strictly to these frozen contracts.
 
-> **Turkish Version / Türkçe Versiyon:** [Mimari Kararlar (../tr/DECISIONS.md)](../tr/DECISIONS.md)
+> **Turkish Version / Türkçe Versiyon:** [Mimari Kararlar (DECISIONS.md)](../tr/DECISIONS.md)
 
 ## Decision Summary Matrix
 

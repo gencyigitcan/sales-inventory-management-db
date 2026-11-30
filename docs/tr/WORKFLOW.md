@@ -3,7 +3,7 @@
 
 Bu doküman, projenin tüm fazlarının durumunu, tamamlanan işlemleri, sorumlu agent'ları ve kalite kapılarını (Quality Gates) takip etmek için hazırlanmıştır.
 
-> **İngilizce Versiyon / English Version:** [WORKFLOW.md](WORKFLOW.md)
+> **İngilizce Versiyon / English Version:** [Workflow (WORKFLOW.md)](../en/WORKFLOW.md)
 
 ---
 
@@ -17,7 +17,7 @@ Bu doküman, projenin tüm fazlarının durumunu, tamamlanan işlemleri, sorumlu
 | **Faz 3** | **Sipariş Saklı Yordamı (Stored Procedure)** | SQL Developer, Independent Reviewer | `STATİK ONAYLANDI (RUNTIME PENDING)` | `sql/03_sp.sql` (`sp_SiparisOlustur`) | 0 Critical/High kod hatası; INDEX(PK_Stoklar) sertleştirmesi yapıldı; Runtime çalıştırma bekleniyor |
 | **Faz 4** | **İş Kuralları Tetikleyicileri (Triggers)** | SQL Developer, Independent Reviewer | `STATİK ONAYLANDI (RUNTIME PENDING)` | `sql/04_triggers.sql` (Fiyat & İade Tetikleyicileri) | 0 Critical, 0 High, 0 Medium denetim onayı; F04-01 clustered drive table defansif sertleştirmesi yapıldı |
 | **Faz 5** | **Analitik Raporlama Sorgusu** | Reporting Engineer, Independent Reviewer | `STATİK ONAYLANDI (RUNTIME PENDING)` | `sql/05_query.sql` (31 Kolonluk Kanonik UNION ALL Şeması) | 0 Critical, 0 High, 0 Medium denetim onayı; Bulgu-01 açık CAST tip sertleştirmesi uygulandı |
-| **Faz 6** | **Performans & Çapraz Güvenlik İncelemesi** | Performance Reviewer, Independent Reviewer | `TAMAMLANDI (DONE)` | `docs/PERFORMANCE_NOTES.md`, Plan Analizi | İndeks gerekçelendirme, sargability, anti-fanout, deadlock ve bellek analizi tamamlandı |
+| **Faz 6** | **Performans & Çapraz Güvenlik İncelemesi** | Performance Reviewer, Independent Reviewer | `TAMAMLANDI (DONE)` | `PERFORMANCE_NOTES.md`, Plan Analizi | İndeks gerekçelendirme, sargability, anti-fanout, deadlock ve bellek analizi tamamlandı |
 | **Faz 7** | **Nihai Teslimat & Paketleme** | Orchestrator | `TAMAMLANDI (DONE)` | `README.md`, `DELIVERY_CHECKLIST.md`, İzlenebilirlik | 5 SQL dosyası eksiksiz teslim edildi; tüm checklist maddeleri onaylandı |
 
 ---

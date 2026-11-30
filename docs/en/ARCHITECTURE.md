@@ -1,6 +1,6 @@
 # Database Architecture
 
-> **Turkish Version / Türkçe Versiyon:** [Veritabanı Mimarisi (../tr/ARCHITECTURE.md)](../tr/ARCHITECTURE.md)
+> **Turkish Version / Türkçe Versiyon:** [Veritabanı Mimarisi (ARCHITECTURE.md)](../tr/ARCHITECTURE.md)
 
 ## Schemas
 Use `dbo` for all database objects unless a compelling separation is documented. Keep required objects clearly named and avoid unnecessary abstraction.

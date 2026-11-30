@@ -3,7 +3,7 @@
 
 Aşağıdaki tüm teslimat bileşenleri bağımsız denetimden geçmiş ve eksiksiz olarak doğrulanmıştır:
 
-> **İngilizce Versiyon / English Version:** [DELIVERY_CHECKLIST.md](DELIVERY_CHECKLIST.md)
+> **İngilizce Versiyon / English Version:** [Delivery Checklist (DELIVERY_CHECKLIST.md)](../en/DELIVERY_CHECKLIST.md)
 
 ---
 
@@ -20,6 +20,6 @@ Aşağıdaki tüm teslimat bileşenleri bağımsız denetimden geçmiş ve eksik
 - [x] Çok satırlı tetikleyici testleri geçmiştir (`tests/03_price_trigger_tests.sql` ve `tests/04_return_trigger_tests.sql`).
 - [x] İade kota aşımı ve eşzamanlı iade testleri geçmiştir (Statement 1 ve Statement 2 RCSI-safe kilit deseni).
 - [x] Raporlama metrikleri bağımsız kontrol sorgularıyla kuruşu kuruşuna mutabık kılınmıştır (`tests/05_reporting_reconciliation.sql`).
-- [x] Performans notları tamamlanmıştır (`docs/PERFORMANCE_NOTES.md`), indeks gerekçelendirmesi, sargability, deadlock önleme ve bellek optimizasyonunu kapsar.
+- [x] Performans notları tamamlanmıştır (`PERFORMANCE_NOTES.md`), indeks gerekçelendirmesi, sargability, deadlock önleme ve bellek optimizasyonunu kapsar.
 - [x] Çözülmemiş hiçbir kritik veya yüksek seviyeli inceleme bulgusu kalmamıştır (Tüm fazlar Bağımsız Denetçi tarafından 0 Critical, 0 High ile onaylanmıştır).
 - [x] Teslimat paketi yalnızca amaçlanan üretim çıktılarını içerir; hiçbir yerel parola, geçici log veya yedekleme dosyası barındırmaz.

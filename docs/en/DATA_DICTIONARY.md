@@ -5,7 +5,7 @@
 **Contract Status:** `FROZEN FOR IMPLEMENTATION` (`2026-11-30`)  
 **Scope:** 20 required business tables + 1 sequence (`dbo.Seq_SiparisNo`) + 1 TVP type (`dbo.SiparisKalemType`)  
 
-> **Turkish Version / Türkçe Versiyon:** [Veri Sözlüğü (../tr/DATA_DICTIONARY.md)](../tr/DATA_DICTIONARY.md)
+> **Turkish Version / Türkçe Versiyon:** [Veri Sözlüğü (DATA_DICTIONARY.md)](../tr/DATA_DICTIONARY.md)
 
 ---
 

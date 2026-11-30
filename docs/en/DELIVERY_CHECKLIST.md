@@ -3,7 +3,7 @@
 
 All deliverable components below have been independently audited, tested, and verified:
 
-> **Turkish Version / Türkçe Versiyon:** [DELIVERY_CHECKLIST_TR.md](../tr/DELIVERY_CHECKLIST.md)
+> **Turkish Version / Türkçe Versiyon:** [Teslimat Kontrol Listesi (DELIVERY_CHECKLIST.md)](../tr/DELIVERY_CHECKLIST.md)
 
 ---
 
@@ -20,6 +20,6 @@ All deliverable components below have been independently audited, tested, and ve
 - [x] Multi-row trigger assertions passed (`tests/03_price_trigger_tests.sql` and `tests/04_return_trigger_tests.sql`).
 - [x] Return overrun and concurrent return tests passed (Statement 1 and Statement 2 RCSI-safe lock design).
 - [x] Report measures reconciled against control queries (`tests/05_reporting_reconciliation.sql`).
-- [x] Performance notes completed (`docs/PERFORMANCE_NOTES.md`), covering index justification, sargability, deadlock avoidance, and memory optimization.
+- [x] Performance notes completed (`PERFORMANCE_NOTES.md`), covering index justification, sargability, deadlock avoidance, and memory optimization.
 - [x] Zero critical/high review findings remain (All phases officially approved by the Independent Reviewer).
 - [x] Delivery package contains only intended deliverables; no local secrets, temporary logs, or database backups.

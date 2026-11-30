@@ -17,7 +17,7 @@ Projeyi ilk kez inceleyen bir mühendisin veya yöneticinin aradığı her konuy
 | **[GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md)** | TR | **Kullanım Kılavuzu:** Sistem bileşenlerinin entegrasyonu, parametreleri, beklenen ve mevcutta dönen verileri ve çıktı analizleri. |
 | **[DATA_DICTIONARY.md](DATA_DICTIONARY.md)** | TR/EN | **Veri Sözlüğü:** 20 tablonun kolonları, veri tipleri, PK/FK ilişkileri, CHECK kısıtları, 5 adet hesaplanan (PERSISTED) kolon ve indeks tanımları. |
 | **[DECISIONS.md](DECISIONS.md)** | TR/EN | **Mimari Kararlar (D01–D20):** Para birimi, bakiye-defter mutabakatı, eşzamanlı kilit sıralaması, iade kuralları ve ciro formülasyonu gibi 20 dondurulmuş karar. |
-| **[PERFORMANCE_NOTES_TR.md](PERFORMANCE_NOTES.md)** | TR | **Performans & İndeks Analizi:** Sargability, covering range seek indeksleri, anti-fanout bellek optimizasyonu ve execution plan incelemeleri. |
+| **[PERFORMANCE_NOTES.md](PERFORMANCE_NOTES.md)** | TR | **Performans & İndeks Analizi:** Sargability, covering range seek indeksleri, anti-fanout bellek optimizasyonu ve execution plan incelemeleri. |
 
 ---
 
@@ -26,9 +26,9 @@ Projeyi ilk kez inceleyen bir mühendisin veya yöneticinin aradığı her konuy
 ### 1. Sistem Tasarımı ve Veri Modeli
 - **[DATA_DICTIONARY.md](DATA_DICTIONARY.md):**
   - Ulkeler, Sehirler, Musteriler, MusteriAdresleri, Kategoriler, Markalar, Urunler, Tedarikciler, UrunTedarikci, Depolar, Stoklar, StokHareketleri, Departmanlar, Calisanlar, Siparisler, SiparisDetaylari, Odemeler, Kargolar, Iadeler, FiyatGecmisi tablolarının detaylı teknik spesifikasyonları.
-- **[ARCHITECTURE_TR.md](ARCHITECTURE.md):**
+- **[ARCHITECTURE.md](ARCHITECTURE.md):**
   - Katmanlı veri bütünlüğü (Declarative Constraints -> Procedural Concurrency -> Set-based Triggers -> Reconciliation).
-- **[PROJECT_OVERVIEW_TR.md](PROJECT_OVERVIEW.md):**
+- **[PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md):**
   - Çok depolu dağıtım işletmesinin iş bağlamı, etki alanı sınırları ve kurumsal modelleme hedefleri.
 
 ### 2. Mimari Kararlar ve İş Kuralları
@@ -48,13 +48,13 @@ Projeyi ilk kez inceleyen bir mühendisin veya yöneticinin aradığı her konuy
 ### 4. Kalite Güvencesi, Test ve İzlenebilirlik
 - **[REQUIREMENTS_TRACEABILITY.md](REQUIREMENTS_TRACEABILITY.md):**
   - R01'den R25'e kadar tüm şartname gereksinimlerinin kod (`../sql/*.sql`) ve test (`../tests/*.sql`) karşılıkları.
-- **[TEST_STRATEGY_TR.md](TEST_STRATEGY.md):**
+- **[TEST_STRATEGY.md](TEST_STRATEGY.md):**
   - Şema iddiaları, tohum mutabakatı, prosedür doğrulamaları, tetikleyici yaşam döngüsü, raporlama kontrolleri ve çoklu oturumlu eşzamanlılık test protokolü.
-- **[ACCEPTANCE_CRITERIA_TR.md](ACCEPTANCE_CRITERIA.md):**
+- **[ACCEPTANCE_CRITERIA.md](ACCEPTANCE_CRITERIA.md):**
   - Tamamı tamamlanmış ve doğrulanmış kabul kriterleri listesi (`[x]`).
-- **[DELIVERY_CHECKLIST_TR.md](DELIVERY_CHECKLIST.md):**
+- **[DELIVERY_CHECKLIST.md](DELIVERY_CHECKLIST.md):**
   - Teslim edilen tüm dosyaların bağımsız denetim onayları ve doğrulama durumları.
-- **[WORKFLOW_TR.md](WORKFLOW.md):**
+- **[WORKFLOW.md](WORKFLOW.md):**
   - Faz 0'dan Faz 6'ya kadar yürütülen süreçlerin, revizyonların ve onayların kronolojik günlüğü.
 
 ---
@@ -63,8 +63,8 @@ Projeyi ilk kez inceleyen bir mühendisin veya yöneticinin aradığı her konuy
 
 | SQL Kodu | İlgili Doküman | Doğrulayan Test Dosyası |
 |---|---|---|
-| **[../sql/01_schema.sql](../../sql/tr/01_schema.sql)** | [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | `../tests/00_schema_assertions.sql` |
-| **[../sql/02_data.sql](../../sql/tr/02_data.sql)** | [GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md) §2 | `../tests/01_seed_assertions.sql` |
-| **[../sql/03_sp.sql](../../sql/tr/03_sp.sql)** | [GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md) §3 | `../tests/02_order_procedure_tests.sql`, `../tests/06_concurrency_test_instructions.md` |
-| **[../sql/04_triggers.sql](../../sql/tr/04_triggers.sql)** | [GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md) §4 | `../tests/03_price_trigger_tests.sql`, `../tests/04_return_trigger_tests.sql` |
-| **[../sql/05_query.sql](../../sql/tr/05_query.sql)** | [GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md) §5 | `../tests/05_reporting_reconciliation.sql` |
+| **[sql/tr/01_schema.sql](../../sql/tr/01_schema.sql)** | [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | `tests/00_schema_assertions.sql` |
+| **[sql/tr/02_data.sql](../../sql/tr/02_data.sql)** | [GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md) §2 | `tests/01_seed_assertions.sql` |
+| **[sql/tr/03_sp.sql](../../sql/tr/03_sp.sql)** | [GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md) §3 | `tests/02_order_procedure_tests.sql`, `tests/tr/06_concurrency_test_instructions.md` |
+| **[sql/tr/04_triggers.sql](../../sql/tr/04_triggers.sql)** | [GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md) §4 | `tests/03_price_trigger_tests.sql`, `tests/04_return_trigger_tests.sql` |
+| **[sql/tr/05_query.sql](../../sql/tr/05_query.sql)** | [GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md](GEREKSINIMLER_VE_KULLANIM_KILAVUZU.md) §5 | `tests/05_reporting_reconciliation.sql` |

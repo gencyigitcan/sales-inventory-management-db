@@ -4,7 +4,7 @@
 > **Sözleşme Uyumu:** `INTENT.md`, [DECISIONS.md](DECISIONS.md) (`D01`–`D20`), [DATA_DICTIONARY.md](DATA_DICTIONARY.md), [ACCEPTANCE_CRITERIA.md](ACCEPTANCE_CRITERIA.md), [REQUIREMENTS_TRACEABILITY.md](REQUIREMENTS_TRACEABILITY.md).  
 > **Doğrulama İlkesi:** Yalnızca kod incelemesine dayanarak asla çalışma zamanı (runtime) doğrulaması iddia edilmez; ardışık tek oturumlu testlerle eşzamanlılık güvenliği kanıtlanmış sayılamaz.
 
-> **İngilizce Versiyon / English Version:** [TEST_STRATEGY.md](TEST_STRATEGY.md)
+> **İngilizce Versiyon / English Version:** [Test Strategy (TEST_STRATEGY.md)](../en/TEST_STRATEGY.md)
 
 ---
 

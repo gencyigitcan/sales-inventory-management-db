@@ -8,7 +8,7 @@ Satış ve Stok Yönetimi Veritabanı Sistemi (**Microsoft SQL Server 2019+**, u
 > - Doğrulama betiklerini çalıştırmadan önce `sql/01_schema.sql` .. `sql/05_query.sql` dosyalarının kurulu olduğundan emin olunuz.
 > - **Eşzamanlılık testleri kesinlikle iki bağımsız SQL Server oturumu ile yapılmalıdır.** Ardışık tek oturumlu bir betik asla yarış koşulu güvenliğinin kanıtı sayılamaz.
 
-> **İngilizce Versiyon / English Version:** [README.md](../en/README.md)
+> **İngilizce Versiyon / English Version:** [Test Suite Guide (English)](../en/README.md)
 
 ---
 
