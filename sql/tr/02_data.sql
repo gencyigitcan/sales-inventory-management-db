@@ -22,6 +22,9 @@
 ===============================================================================
 */
 
+USE SatisStokDB;
+GO
+
 SET ANSI_NULLS ON;
 SET QUOTED_IDENTIFIER ON;
 SET NOCOUNT ON;
@@ -687,25 +690,25 @@ BEGIN TRY
     ---------------------------------------------------------------------------
     CREATE TABLE #OrderSeed
     (
-        SiparisNo     NVARCHAR(30)  NOT NULL PRIMARY KEY,
-        MusteriKodu   NVARCHAR(30)  NOT NULL,
-        AdresBasligi  NVARCHAR(50)  NOT NULL,
-        DepoKodu      NVARCHAR(30)  NOT NULL,
-        SicilNo       NVARCHAR(30)  NOT NULL,
+        SiparisNo     NVARCHAR(30)  COLLATE database_default NOT NULL PRIMARY KEY,
+        MusteriKodu   NVARCHAR(30)  COLLATE database_default NOT NULL,
+        AdresBasligi  NVARCHAR(50)  COLLATE database_default NOT NULL,
+        DepoKodu      NVARCHAR(30)  COLLATE database_default NOT NULL,
+        SicilNo       NVARCHAR(30)  COLLATE database_default NOT NULL,
         MonthOffset   INT           NOT NULL,
         DayOffset     INT           NOT NULL,
         HourOffset    INT           NOT NULL,
         SeqInMonth    INT           NOT NULL,
-        SiparisDurumu VARCHAR(20)   NOT NULL,
-        OdemeSenaryo  VARCHAR(30)   NOT NULL,
-        KargoSenaryo  VARCHAR(30)   NOT NULL,
-        SiparisNotu   NVARCHAR(500) NULL
+        SiparisDurumu VARCHAR(20)   COLLATE database_default NOT NULL,
+        OdemeSenaryo  VARCHAR(30)   COLLATE database_default NOT NULL,
+        KargoSenaryo  VARCHAR(30)   COLLATE database_default NOT NULL,
+        SiparisNotu   NVARCHAR(500) COLLATE database_default NULL
     );
 
     CREATE TABLE #OrderLineSeed
     (
-        SiparisNo     NVARCHAR(30)  NOT NULL,
-        StokKodu      NVARCHAR(50)  NOT NULL,
+        SiparisNo     NVARCHAR(30)  COLLATE database_default NOT NULL,
+        StokKodu      NVARCHAR(50)  COLLATE database_default NOT NULL,
         Miktar        DECIMAL(18,2) NOT NULL,
         SnapshotFiyat DECIMAL(19,4) NOT NULL,
         PRIMARY KEY (SiparisNo, StokKodu)
@@ -1642,12 +1645,12 @@ BEGIN TRY
     ---------------------------------------------------------------------------
     CREATE TABLE #ReturnSeed
     (
-        SiparisNo     NVARCHAR(30)  NOT NULL,
-        StokKodu      NVARCHAR(50)  NOT NULL,
-        ReturnDepo    NVARCHAR(30)  NOT NULL,
+        SiparisNo     NVARCHAR(30)  COLLATE database_default NOT NULL,
+        StokKodu      NVARCHAR(50)  COLLATE database_default NOT NULL,
+        ReturnDepo    NVARCHAR(30)  COLLATE database_default NOT NULL,
         IadeMiktari   DECIMAL(18,2) NOT NULL,
-        IadeNedeni    NVARCHAR(300) NOT NULL,
-        IadeDurumu    VARCHAR(20)   NOT NULL,
+        IadeNedeni    NVARCHAR(300) COLLATE database_default NOT NULL,
+        IadeDurumu    VARCHAR(20)   COLLATE database_default NOT NULL,
         DaysAfter     INT           NOT NULL,
         OnayDaysAfter INT           NULL
     );
